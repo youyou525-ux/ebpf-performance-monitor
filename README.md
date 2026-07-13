@@ -1,13 +1,4 @@
 ---
-AIGC:
-    Label: "1"
-    ContentProducer: 001191110102MACQD9K64018705
-    ProduceID: 2728356814795668_0/project_7655245746056413486-files/README.md
-    ReservedCode1: ""
-    ContentPropagator: 001191110102MACQD9K64028705
-    PropagateID: 2728356814795668#1783935961193
-    ReservedCode2: ""
----
 # 基于 eBPF 的 Linux 性能监控工具
 
 > 基于 libbpf + CO-RE 技术的轻量级 Linux 性能监控系统，覆盖 **CPU、内存、磁盘、文件、网络** 五大维度共 **20 项性能指标**，提供实时终端监控、CSV 数据导出、Prometheus 指标暴露和 Grafana 可视化能力。
@@ -198,8 +189,4 @@ python3 scripts/ebpf_web_dashboard.py
 - 每个工具独立编译、独立运行，互不依赖
 
 ## License
-
-MIT
-
----
 
