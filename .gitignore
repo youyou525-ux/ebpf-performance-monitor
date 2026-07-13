@@ -1,0 +1,7 @@
+*.o
+*.bpf.o
+*.skel.h
+monitor_data/
+*.csv
+__pycache__/
+*.pyc
