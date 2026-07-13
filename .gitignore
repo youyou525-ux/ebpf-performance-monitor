@@ -5,3 +5,12 @@ monitor_data/
 *.csv
 __pycache__/
 *.pyc
+# 编译产物
+cpu_stats
+mem_stats
+disk_monitor
+file_stats
+net_monitor
+*.bpf.o
+*.skel.h
+vmlinux.h
